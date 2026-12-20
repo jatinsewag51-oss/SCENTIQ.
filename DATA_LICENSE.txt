@@ -1,3 +1,15 @@
-Creative Commons Attribution 4.0 International (CC BY 4.0)
-Full text: https://creativecommons.org/licenses/by/4.0/legalcode
-Attribution: Scento — https://www.scento.com/perfume-database
+SCENTIQ – Dataset Attribution
+
+Original Dataset: Scento Perfume Database
+Original Creator: Scento
+Source: https://www.scento.com/perfume-database
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Modifications:
+The original dataset has been cleaned, processed, categorized and expanded for SCENTIQ. Additional fragrance profiles, recommendation categories and Indian retail price information have been incorporated.
+
+Third-party information, trademarks and images may be subject to separate rights and licensing conditions.
+
+SCENTIQ is an independent student project and is not affiliated with or endorsed by Scento.

@@ -12,3 +12,15 @@ Discover (optional INR budget), alternatives, side-by-side comparison, layering 
 
 ## Release checks
 JavaScript syntax and dataset counts checked. Browser/mobile interaction and deployed site require manual testing. See RELEASE_CHECKLIST.md. The static website is not a Streamlit application; if required by the assignment, submit a separate Streamlit implementation.
+
+
+## Dataset Attribution
+
+- Original creator: Scento
+- Source: https://www.scento.com/perfume-database
+- License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+- License URL: https://creativecommons.org/licenses/by/4.0/
+
+The original dataset has been modified and expanded for SCENTIQ.
+
+See DATA_LICENSE.txt for additional details.
